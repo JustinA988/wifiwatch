@@ -1,0 +1,5 @@
+192.168.1.1 dev wlan0 lladdr a0:63:91:11:22:00 REACHABLE
+192.168.1.20 dev wlan0 lladdr DA:A1:19:77:88:99 STALE
+192.168.1.10 dev wlan0 lladdr 3c:22:fb:10:20:30 DELAY
+192.168.1.77 dev wlan0  FAILED
+192.168.1.11 dev wlan0 lladdr b8:27:eb:44:55:66 PROBE

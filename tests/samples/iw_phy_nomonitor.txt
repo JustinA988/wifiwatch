@@ -1,0 +1,12 @@
+Wiphy phy0
+	wiphy index: 0
+	Supported interface modes:
+		 * managed
+		 * AP
+		 * P2P-client
+		 * P2P-GO
+	Band 1:
+		Frequencies:
+			* 2412 MHz [1] (22.0 dBm)
+	software interface modes (can always be added):
+		 * monitor

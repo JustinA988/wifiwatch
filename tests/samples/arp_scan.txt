@@ -1,0 +1,10 @@
+Interface: wlan0, type: EN10MB, MAC: 7c:b2:7d:00:00:00, IPv4: 192.168.1.42
+Starting arp-scan 1.10.0 with 256 hosts (https://github.com/royhills/arp-scan)
+192.168.1.1	a0:63:91:11:22:00	NETGEAR
+192.168.1.20	da:a1:19:77:88:99	(Unknown: locally administered)
+192.168.1.30	f0:9f:c2:01:02:03	Ubiquiti Inc
+192.168.1.30	f0:9f:c2:01:02:03	Ubiquiti Inc (DUP: 2)
+192.168.1.44	de:ad:be:ef:00:01	(Unknown)
+
+6 packets received by filter, 0 packets dropped by kernel
+Ending arp-scan 1.10.0: 256 hosts scanned in 1.985 seconds (128.97 hosts/sec). 5 responded

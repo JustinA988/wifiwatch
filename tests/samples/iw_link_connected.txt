@@ -1,0 +1,12 @@
+Connected to a0:63:91:11:22:33 (on wlan0)
+	SSID: MyNet
+	freq: 5180.0
+	RX: 81231233 bytes (70231 packets)
+	TX: 4123123 bytes (21233 packets)
+	signal: -52 dBm
+	rx bitrate: 866.7 MBit/s VHT-MCS 9 80MHz short GI VHT-NSS 2
+	tx bitrate: 780.0 MBit/s VHT-MCS 8 80MHz short GI VHT-NSS 2
+
+	bss flags:	short-slot-time
+	dtim period:	1
+	beacon int:	100
